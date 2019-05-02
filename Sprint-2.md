@@ -10,3 +10,5 @@
 | [#345 - Register and Sign Up have no error treatment](https://github.com/falko-org/Falko/issues/345) | Daniel Marques | Aberta :x: |
 |[#132 - Redirecionamento do botão sprint errado na show de sprint](https://github.com/falko-org/Falko/issues/132)| Bruna Pinos | Fechada :heavy_check_mark: | 
 |[#325 - When creating/deleting a release, its Sprints aren't loaded](https://github.com/falko-org/Falko/issues/325)| Bruna Pinos | Aberta :x: | 
+|[#362 - Sprints can't be create in release displayed](https://github.com/falko-org/Falko/issues/362)| Bruna Pinos | 2 | Aberta :x: | 
+|[#363 - Error in render: "TypeError: Cannot read property 'name' of undefined"](https://github.com/falko-org/Falko/issues/363)| Bruna Pinos | 2 | Aberta :x: |
