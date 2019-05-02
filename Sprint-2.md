@@ -8,6 +8,7 @@
 | [#210 - Export sprint data as Markdown](https://github.com/falko-org/Falko-API/issues/210) | Clarissa Borges | Aberta :x: |
 | [#267 - Mostrar mensagem de erro caso não seja possível visualizar gráfico de erros](https://github.com/falko-org/Falko/issues/267) | Daniel Marques               | Aberta :x:                                |
 | [#345 - Register and Sign Up have no error treatment](https://github.com/falko-org/Falko/issues/345) | Daniel Marques | Aberta :x: |
+| [#249 - Fazer paginação do backlog (issues)](https://github.com/falko-org/Falko/issues/249) | Daniel Marques | Aberta :x: |
 |[#132 - Redirecionamento do botão sprint errado na show de sprint](https://github.com/falko-org/Falko/issues/132)| Bruna Pinos | Fechada :heavy_check_mark: | 
 |[#325 - When creating/deleting a release, its Sprints aren't loaded](https://github.com/falko-org/Falko/issues/325)| Bruna Pinos | Aberta :x: | 
 |[#362 - Sprints can't be create in release displayed](https://github.com/falko-org/Falko/issues/362)| Bruna Pinos | Aberta :x: | 
