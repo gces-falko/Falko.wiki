@@ -1,7 +1,7 @@
 | Issue                                                                                                                               | Responsáveis                 | Situação da issue no fechamento da Sprint |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------|
-| [#211 - Document API](https://github.com/falko-org/Falko-API/issues/211)                                                            | Filipe Barcelos              | Aberta :x:                                |
-| [#209 - Support Password Recovery](https://github.com/falko-org/Falko-API/issues/209)                                               | Wallacy Coutinho             | Aberta :x:                                |
+| [#211 - Document API](https://github.com/falko-org/Falko-API/issues/211)                                                            | Filipe Barcelos              | Pr Aberto                                |
+| [#209 - Support Password Recovery](https://github.com/falko-org/Falko-API/issues/209)                                               | Wallacy Coutinho             | PR Aberto                                |
 | [#307 - Implement Password recovery](https://github.com/falko-org/Falko/issues/307) | Wallacy Coutinho | Aberta :x: |
 | [#212 - Fix docker-compose.yml](https://github.com/falko-org/Falko-API/issues/212)                               | Clarissa Borges | Aberta :x:                |
 | [#360 - Fix Travis CI build](https://github.com/falko-org/Falko/issues/360)                                                         | Clarissa Borges | Aberta :x:                                |
