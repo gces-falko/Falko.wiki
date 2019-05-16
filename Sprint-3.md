@@ -4,7 +4,7 @@
 | [#225 - Support GitLab projects](https://github.com/falko-org/Falko-API/issues/225)                                                            | Filipe Barcelos              | Aberta :x:   |
 | [#209 - Support Password Recovery](https://github.com/falko-org/Falko-API/issues/209)                                               | Wallacy Coutinho             | PR Aberto                                |
 | [#307 - Implement Password recovery](https://github.com/falko-org/Falko/issues/307) | Wallacy Coutinho | PR Aberto |
+| [#360 - Fix Travis CI build](https://github.com/falko-org/Falko/issues/360)                                                         | Bruna Pinos e Clarissa Borges | Aberta :x:                                |
 | [#212 - Fix docker-compose.yml](https://github.com/falko-org/Falko-API/issues/212)                               | Clarissa Borges | Aberta :x:                |
-| [#360 - Fix Travis CI build](https://github.com/falko-org/Falko/issues/360)                                                         | Clarissa Borges e Bruna Pinos | Aberta :x:                                |
 | [#267 - Mostrar mensagem de erro caso não seja possível visualizar gráfico de erros](https://github.com/falko-org/Falko/issues/267) | Daniel Marques               |Fechada :heavy_check_mark:                                
 | [#249 - Fazer paginação do backlog (issues)](https://github.com/falko-org/Falko/issues/249) | Daniel Marques | PR Aberto |
