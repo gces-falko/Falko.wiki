@@ -33,7 +33,7 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 ## Sprint 4
 | Issue                                                                                                                               | Responsáveis                 | Situação da issue no fechamento da Sprint |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------|
-| [#336 - Use Latest node for project and lock it](https://github.com/falko-org/Falko/issues/336)                               | Clarissa Borges | Aberta :x:                |
+| [#336 - Use Latest node for project and lock it](https://github.com/falko-org/Falko/issues/336)                               | Bruna Pinos e Clarissa Borges | Aberta :x:                |
 | [#317 - Broken layout in Releases](https://github.com/falko-org/Falko/issues/317) | Filipe Barcelos e Daniel Marques | Aberta :x: |
 | [#317 - Broken layout in Releases](https://github.com/falko-org/Falko/issues/317) | Filipe Barcelos e Daniel Marques | Aberta :x: |
 | [#348 - Deprecated footer message](https://github.com/falko-org/Falko/issues/348) | Filipe Barcelos e Daniel Marques | Aberta :x: |
