@@ -4,7 +4,7 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 
 | Issue                                                                                                                               | Responsáveis                 | Situação da issue no fechamento da Sprint |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------|
-| [#211 - Document API](https://github.com/falko-org/Falko-API/issues/211)                                                            | Filipe Barcelos              | Aberta :x:                                |
+| [#211 - Document API](https://github.com/falko-org/Falko-API/issues/211)                                                            | Filipe Barcelos              | Fechada :heavy_check_mark:                                |
 | [#209 - Support Password Recovery](https://github.com/falko-org/Falko-API/issues/209)                                               | Wallacy Coutinho             | Aberta :x:                                |
 | [#358 - Date validation avoids creating a new release](https://github.com/falko-org/Falko/issues/358)                               | Bruna Pinos, Clarissa Borges | Fechada :heavy_check_mark:                |
 | [#346 - Weird behavior in Register](https://github.com/falko-org/Falko/issues/346)                                                  | Bruna Pinos, Clarissa Borges | Fechada :heavy_check_mark:                |
@@ -14,7 +14,7 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 
 | Issue                                                                                                                               | Responsáveis                 | Situação da issue no fechamento da Sprint |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------|
-| [#307 - Implement Password recovery](https://github.com/falko-org/Falko/issues/307) | Wallacy Coutinho | Aberta :x: |
+| [#307 - Implement Password recovery](https://github.com/falko-org/Falko/issues/307) | Wallacy Coutinho | PR Aberto |
 | [#212 - Fix docker-compose.yml](https://github.com/falko-org/Falko-API/issues/212)                               | Clarissa Borges | Aberta :x:                |
 | [#360 - Fix Travis CI build](https://github.com/falko-org/Falko/issues/360)                                                         | Bruna Pinos e Clarissa Borges | Fechada :heavy_check_mark:                                |
 | [#210 - Export sprint data as Markdown](https://github.com/falko-org/Falko-API/issues/210) | Clarissa Borges | Aberta :x: |
