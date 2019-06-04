@@ -34,6 +34,7 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 | Issue                                                                                                                               | Responsáveis                 | Situação da issue no fechamento da Sprint |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------|
 | [#336 - Use Latest node for project and lock it](https://github.com/falko-org/Falko/issues/336)                               | Bruna Pinos e Clarissa Borges | Aberta :x:                |
-| [#317 - Broken layout in Releases](https://github.com/falko-org/Falko/issues/317) | Filipe Barcelos e Daniel Marques | Aberta :x: |
-| [#317 - Broken layout in Releases](https://github.com/falko-org/Falko/issues/317) | Filipe Barcelos e Daniel Marques | Aberta :x: |
-| [#348 - Deprecated footer message](https://github.com/falko-org/Falko/issues/348) | Filipe Barcelos e Daniel Marques | Aberta :x: |
+| [#317 - Broken layout in Releases](https://github.com/falko-org/Falko/issues/317) | Filipe Barcelos e Daniel Marques | PR Aberto |
+| [#348 - Deprecated footer message](https://github.com/falko-org/Falko/issues/348) | Filipe Barcelos e Daniel Marques | PR Aberto |
+| [#328 - When entering a Sprint, kanban must be auto loaded](https://github.com/falko-org/Falko/issues/328) | Filipe Barcelos e Daniel Marques | PR Aberto |
+| [#276 - Dont import without choosing at least one repo](https://github.com/falko-org/Falko/issues/276) | Filipe Barcelos e Daniel Marques | PR Aberto |
