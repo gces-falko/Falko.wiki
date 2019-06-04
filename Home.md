@@ -18,8 +18,8 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 | [#212 - Fix docker-compose.yml](https://github.com/falko-org/Falko-API/issues/212)                               | Clarissa Borges | Aberta :x:                |
 | [#360 - Fix Travis CI build](https://github.com/falko-org/Falko/issues/360)                                                         | Bruna Pinos e Clarissa Borges | Fechada :heavy_check_mark:                                |
 | [#210 - Export sprint data as Markdown](https://github.com/falko-org/Falko-API/issues/210) | Clarissa Borges | Aberta :x: |
-| [#345 - Register and Sign Up have no error treatment](https://github.com/falko-org/Falko/issues/345) | Daniel Marques | PR Aberto |
-| [#249 - Fazer paginação do backlog (issues)](https://github.com/falko-org/Falko/issues/249) | Daniel Marques | Aberta :x: |
+| [#345 - Register and Sign Up have no error treatment](https://github.com/falko-org/Falko/issues/345) | Daniel Marques | Fechada :heavy_check_mark: |
+| [#249 - Fazer paginação do backlog (issues)](https://github.com/falko-org/Falko/issues/249) | Daniel Marques | Fechada :heavy_check_mark: |
 |[#132 - Redirecionamento do botão sprint errado na show de sprint](https://github.com/falko-org/Falko/issues/132)| Bruna Pinos | Fechada :heavy_check_mark: | 
 |[#325 - When creating/deleting a release, its Sprints aren't loaded](https://github.com/falko-org/Falko/issues/325)| Bruna Pinos | PR Aberto | 
 |[#362 - Sprints can't be create in release displayed](https://github.com/falko-org/Falko/issues/362)| Bruna Pinos | PR Aberto | 
