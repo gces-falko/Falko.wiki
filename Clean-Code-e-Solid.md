@@ -1,4 +1,4 @@
-Cleand Code e Solid
+Clean Code e Solid
 - Clarissa - Backend - [metric_helper.rb](https://github.com/gces-falko/Falko-API/commits/cc-solid-metric_helper)
 - Wallacy - Frontend - [stories.vue](https://github.com/gces-falko/Falko/tree/clean_code_refactoring)
 - Daniel - Backend - [validations_helper.rb](https://github.com/gces-falko/Falko-API/commits/cc_validations_helper)
