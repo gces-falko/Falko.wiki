@@ -38,3 +38,5 @@ O rastreio de todas as issues planejadas e executadas ao longo das Sprints da di
 | [#348 - Deprecated footer message](https://github.com/falko-org/Falko/issues/348) | Filipe Barcelos e Daniel Marques | PR Aberto |
 | [#328 - When entering a Sprint, kanban must be auto loaded](https://github.com/falko-org/Falko/issues/328) | Filipe Barcelos e Daniel Marques | PR Aberto |
 | [#276 - Dont import without choosing at least one repo](https://github.com/falko-org/Falko/issues/276) | Filipe Barcelos e Daniel Marques | PR Aberto |
+| [#235 - Cant move KanBan issues directly to Doing/Done](https://github.com/falko-org/Falko/issues/235) | Wallacy Coutinho | PR Aberto |
+| [#369 - Kanban board does not list any issues](https://github.com/falko-org/Falko/issues/369) | Wallacy Coutinho | PR Aberto |
